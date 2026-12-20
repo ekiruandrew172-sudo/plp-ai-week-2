@@ -1,0 +1,21 @@
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+sales = pd.DataFrame({
+    "date": ["2026-03-01", "2026-03-01", "2026-03-02", "2026-03-02",
+             "2026-03-03", "2026-03-03", "2026-03-04", "2026-03-04",
+             "2026-03-05", "2026-03-05", "2026-03-06", "2026-03-06",
+             "2026-03-06"],
+    "product": [" Sugar", "milk", "Bread ", "Sugar", "MILK", "Unga",
+                "Bread", None, "Unga", "milk", "Sugar", "Bread", "Bread"],
+    "price": ["KES 150", "KES 60", "KES 65", "KES 150", "KES 60",
+              "KES 210", "KES 65", "KES 60", "KES 210", "KES 60",
+              "KES 150", "KES 65", "KES 65"],
+    "quantity": [3, 10, np.nan, 2, 8, 4, 6, 5, 5, 10, 1, 7, 7],
+    "payment": ["M-Pesa", "Cash", "M-Pesa", "M-Pesa", "Cash",
+                "M-Pesa", "Cash", "Cash", "M-Pesa", "Cash",
+                "M-Pesa", "M-Pesa", "M-Pesa"]
+})
